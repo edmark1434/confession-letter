@@ -24,6 +24,9 @@ html, body, #root {
 
 /* Bubbly 3D Button Style */
 .btn-bubbly {
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   box-shadow: 0 6px 0px #ff6b8e; /* Darker pink bottom shadow for 3D effect */
   position: relative;
